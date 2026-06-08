@@ -1,0 +1,31 @@
+{
+  "name": "@teamd/macengage",
+  "version": "0.1.0",
+  "description": "MacEngage MES event management platform",
+  "private": true,
+  "workspaces": [
+    "src/api",
+    "src/database",
+    "src/portal"
+  ],
+  "packageManager": "pnpm@10.18.0",
+  "scripts": {
+    "api": "pnpm --filter @teamd/api start",
+    "dev:mobile": "npm --prefix src/mobile start",
+    "dev:mobile:web": "npm --prefix src/mobile run web",
+    "dev:portal": "pnpm --filter @teamd/portal dev",
+    "db:setup": "pnpm --filter @teamd/database setup",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "@fastify/swagger": "^9.6.0",
+    "@fastify/swagger-ui": "^5.2.3",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^0.553.0"
+  }
+}

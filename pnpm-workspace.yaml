@@ -1,0 +1,4 @@
+packages:
+  - 'src/api'
+  - 'src/database'
+  - 'src/portal'

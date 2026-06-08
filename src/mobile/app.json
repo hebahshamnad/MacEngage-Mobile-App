@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "MacEngage",
+    "slug": "mes-events-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#7A003C",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.teamd.mesevents",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "8"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7A003C"
+      },
+      "package": "com.teamd.mesevents"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "owner": "bdbebeb",
+    "extra": {
+      "eas": {
+        "projectId": "32a20674-ea6c-4254-8a17-6c69b627a7f5"
+      }
+    }
+  }
+}
