@@ -83,16 +83,6 @@ $env:OTP_EMAIL_SUBJECT="Your MES verification code"
 $env:OTP_EXPOSE_DEV_CODE="true"
 ```
 
-**macOS / Linux:**
-
-```bash
-export DATABASE_URL="postgresql://postgres:your-password@localhost:5432/large_event_db"
-export GOOGLE_APPS_SCRIPT_WEBHOOK_URL="https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec"
-export EMAIL_WEBHOOK_SECRET="your-secret-key"
-export OTP_EMAIL_SUBJECT="Your MES verification code"
-export OTP_EXPOSE_DEV_CODE="true"
-```
-
 `OTP_EXPOSE_DEV_CODE=true` shows the OTP in the API response during local development so you can log in without email delivery configured.
 
 ### 3. Set Up the Database
@@ -150,17 +140,6 @@ pnpm dev:portal
 
 The portal runs at **http://localhost:3030**.
 
----
-
-## Quick Reference
-
-| What | Command | URL |
-|------|---------|-----|
-| API | `pnpm api` | http://localhost:3125 |
-| App (web) | `pnpm dev:mobile:web` | http://localhost:8081 |
-| App (mobile) | `cd src/mobile && npx expo start --lan` | Expo Go QR code |
-| Portal | `pnpm dev:portal` | http://localhost:3030 |
-| DB setup | `pnpm db:setup` | — |
 
 ---
 
